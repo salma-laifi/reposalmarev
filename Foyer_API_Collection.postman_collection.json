@@ -1,0 +1,305 @@
+{
+  "info": {
+    "name": "Foyer API Collection",
+    "description": "Collection complète pour tester tous les endpoints du projet tp-foyer",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Chambre",
+      "item": [
+        {
+          "name": "Get All Chambres",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/chambre/retrieve-all-chambres",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["chambre", "retrieve-all-chambres"]
+            }
+          }
+        },
+        {
+          "name": "Get Chambre by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/chambre/retrieve-chambre/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["chambre", "retrieve-chambre", "1"]
+            }
+          }
+        },
+        {
+          "name": "Get Chambres by Type",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/chambre/by-type/SIMPLE",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["chambre", "by-type", "SIMPLE"]
+            }
+          }
+        },
+        {
+          "name": "Get All Chambres DTO",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/chambre/dto/all",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["chambre", "dto", "all"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bloc",
+      "item": [
+        {
+          "name": "Get All Blocs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/bloc/retrieve-all-blocs",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["bloc", "retrieve-all-blocs"]
+            }
+          }
+        },
+        {
+          "name": "Get Bloc by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/bloc/retrieve-bloc/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["bloc", "retrieve-bloc", "1"]
+            }
+          }
+        },
+        {
+          "name": "Get Bloc by Nom",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/bloc/by-nom/BlocA",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["bloc", "by-nom", "BlocA"]
+            }
+          }
+        },
+        {
+          "name": "Get All Blocs DTO",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/bloc/dto/all",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["bloc", "dto", "all"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Etudiant",
+      "item": [
+        {
+          "name": "Get All Etudiants",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/etudiant/retrieve-all-etudiants",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["etudiant", "retrieve-all-etudiants"]
+            }
+          }
+        },
+        {
+          "name": "Get Etudiant by CIN",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/etudiant/by-cin/12345678",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["etudiant", "by-cin", "12345678"]
+            }
+          }
+        },
+        {
+          "name": "Get Etudiants by Ecole",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/etudiant/by-ecole/ESPRIT",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["etudiant", "by-ecole", "ESPRIT"]
+            }
+          }
+        },
+        {
+          "name": "Get All Etudiants DTO",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/etudiant/dto/all",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["etudiant", "dto", "all"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reservation",
+      "item": [
+        {
+          "name": "Get All Reservations",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/reservation/retrieve-all-reservations",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["reservation", "retrieve-all-reservations"]
+            }
+          }
+        },
+        {
+          "name": "Get Reservations by Valide",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/reservation/by-valide/true",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["reservation", "by-valide", "true"]
+            }
+          }
+        },
+        {
+          "name": "Get All Reservations DTO",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/reservation/dto/all",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["reservation", "dto", "all"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Foyer",
+      "item": [
+        {
+          "name": "Get All Foyers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/foyer/retrieve-all-foyers",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["foyer", "retrieve-all-foyers"]
+            }
+          }
+        },
+        {
+          "name": "Get Foyer by Nom",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/foyer/by-nom/FoyerA",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["foyer", "by-nom", "FoyerA"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Universite",
+      "item": [
+        {
+          "name": "Get All Universites",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/universite/retrieve-all-universites",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["universite", "retrieve-all-universites"]
+            }
+          }
+        },
+        {
+          "name": "Get Universite by Nom",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8081/universite/by-nom/ESPRIT",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8081",
+              "path": ["universite", "by-nom", "ESPRIT"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
